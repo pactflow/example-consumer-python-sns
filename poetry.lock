@@ -152,14 +152,14 @@ files = [
 
 [[package]]
 name = "pact-python"
-version = "4.2.0"
+version = "4.3.0"
 description = "Tool for creating and verifying consumer-driven contracts using the Pact framework."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "pact_python-4.2.0-py3-none-any.whl", hash = "sha256:99bf0e5fbf6211a46bb0b362282fbdd09da4b59106b3ad02d10232f716f24965"},
-    {file = "pact_python-4.2.0.tar.gz", hash = "sha256:2940d8895421b10576e04b6f1a19a815d81be68b9f777a92c1014426c70d234f"},
+    {file = "pact_python-4.3.0-py3-none-any.whl", hash = "sha256:805114db2be4774d5c7f877db239b944696e37ab70482765cf1c69a35197b93d"},
+    {file = "pact_python-4.3.0.tar.gz", hash = "sha256:972651171e27d7c3014626117ead6dec7e7f98123ad4bff1808f640968ce512f"},
 ]
 
 [package.dependencies]
@@ -319,4 +319,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "2abbc602d1e04bdb1360a3290e37d5814797527aa3a05e93f111c0253179434a"
+content-hash = "e5422d1a8513b8584ccf46aa803ab68549dd60bdfcd994eaf5bd22274fc19370"
